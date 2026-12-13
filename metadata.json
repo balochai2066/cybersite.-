@@ -1,0 +1,6 @@
+{
+  "name": "CyberSite",
+  "description": "CyberSite — Your Personal Digital Storage. Private cloud file vault for documents, PDFs, pictures, videos, and folders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
